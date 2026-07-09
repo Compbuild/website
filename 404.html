@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compbuild</title>
+<script>
+// GitHub Pages serves this file for any unknown path. Clean section URLs
+// (/studio, /worlds, /textures, /support) are redirected to the homepage,
+// which restores the clean URL and scrolls to the section. Everything else
+// falls back to home.
+(function(){
+  var sections = { '/studio':1, '/worlds':1, '/textures':1, '/support':1, '/home':1 };
+  var p = location.pathname.replace(/\/+$/, '');
+  if(sections[p]){
+    location.replace('/?p=' + encodeURIComponent(p) + location.hash);
+  } else {
+    location.replace('/');
+  }
+})();
+</script>
+</head>
+<body></body>
+</html>

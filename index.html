@@ -50,15 +50,15 @@
 
   <!-- nav -->
   <nav data-nav style="position:fixed;top:0;left:0;right:0;z-index:110;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px clamp(20px,4vw,56px);background:color-mix(in srgb,var(--bg,#fff) 78%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:background-color .6s ease,border-color .35s ease">
-    <a href="#top" data-hover style="display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--fg,#0b0b0b)">
+    <a href="/" data-route data-hover style="display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--fg,#0b0b0b)">
       <img data-logo src="assets/logo.png" alt="Compbuild" style="height:22px;width:auto;display:block"/>
       <span style="font-weight:700;font-size:16px;letter-spacing:-.01em">Compbuild</span>
     </a>
     <div style="display:flex;align-items:center;gap:clamp(16px,2.4vw,34px)">
-      <a href="#studio" data-hover style="text-decoration:none;color:var(--fg,#0b0b0b);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.6">Studio</a>
-      <a href="#worlds" data-hover style="text-decoration:none;color:var(--fg,#0b0b0b);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.6">Worlds</a>
-      <a href="#textures" data-hover style="text-decoration:none;color:var(--fg,#0b0b0b);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.6">Textures</a>
-      <a href="#support" data-hover style="text-decoration:none;color:var(--fg,#0b0b0b);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.6">Support</a>
+      <a href="/studio" data-route data-hover style="text-decoration:none;color:var(--fg,#0b0b0b);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.6">Studio</a>
+      <a href="/worlds" data-route data-hover style="text-decoration:none;color:var(--fg,#0b0b0b);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.6">Worlds</a>
+      <a href="/textures" data-route data-hover style="text-decoration:none;color:var(--fg,#0b0b0b);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.6">Textures</a>
+      <a href="/support" data-route data-hover style="text-decoration:none;color:var(--fg,#0b0b0b);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.6">Support</a>
       <a href="https://discord.gg/Kw7stMa" target="_blank" rel="noopener" data-hover style="text-decoration:none;color:var(--fg,#0b0b0b);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.6">Discord</a>
       <button data-hover data-action="copyIp" style="cursor:none;display:flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid var(--line,rgba(11,11,11,.16));border-radius:999px;background:transparent;color:var(--fg,#0b0b0b);font-family:inherit;font-size:12px;font-weight:600;letter-spacing:.02em;transition:border-color .3s ease">
         <span style="width:6px;height:6px;border-radius:50%;background:var(--fg,#0b0b0b)"></span>
@@ -312,8 +312,8 @@
         </button>
       </div>
       <div style="display:flex;gap:clamp(28px,5vw,70px);flex-wrap:wrap">
-        <div style="display:flex;flex-direction:column;gap:11px"><span style="font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.5">Worlds</span><a href="#worlds" data-hover style="text-decoration:none;color:var(--bg,#fff);font-size:14px;opacity:.85">Projects</a><a href="#worlds" data-hover style="text-decoration:none;color:var(--bg,#fff);font-size:14px;opacity:.85">Build-worlds</a></div>
-        <div style="display:flex;flex-direction:column;gap:11px"><span style="font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.5">Studio</span><a href="#studio" data-hover style="text-decoration:none;color:var(--bg,#fff);font-size:14px;opacity:.85">About</a><a href="#support" data-hover style="text-decoration:none;color:var(--bg,#fff);font-size:14px;opacity:.85">Support</a></div>
+        <div style="display:flex;flex-direction:column;gap:11px"><span style="font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.5">Worlds</span><a href="/worlds" data-route data-hover style="text-decoration:none;color:var(--bg,#fff);font-size:14px;opacity:.85">Projects</a><a href="/worlds" data-route data-hover style="text-decoration:none;color:var(--bg,#fff);font-size:14px;opacity:.85">Build-worlds</a></div>
+        <div style="display:flex;flex-direction:column;gap:11px"><span style="font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.5">Studio</span><a href="/studio" data-route data-hover style="text-decoration:none;color:var(--bg,#fff);font-size:14px;opacity:.85">About</a><a href="/support" data-route data-hover style="text-decoration:none;color:var(--bg,#fff);font-size:14px;opacity:.85">Support</a></div>
         <div style="display:flex;flex-direction:column;gap:11px"><span style="font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.5">Connect</span><a href="https://discord.gg/Kw7stMa" target="_blank" rel="noopener" data-hover style="text-decoration:none;color:var(--bg,#fff);font-size:14px;opacity:.85">Discord</a><a href="https://www.patreon.com/c/compbuild" target="_blank" rel="noopener" data-hover style="text-decoration:none;color:var(--bg,#fff);font-size:14px;opacity:.85">Patreon</a></div>
       </div>
     </div>
@@ -697,6 +697,46 @@ class Component extends DCLogic {
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
+})();
+</script>
+<script>
+// Clean-URL router: maps homepage sections to real paths (/studio, /worlds,
+// /textures, /support) using the History API, with a 404.html fallback for
+// direct links + refreshes. No hashes in the address bar.
+(function(){
+  if(location.protocol !== 'http:' && location.protocol !== 'https:') return; // pushState needs http(s)
+  var path2id = { '/':'top', '/home':'top', '/studio':'studio', '/worlds':'worlds', '/textures':'textures', '/support':'support' };
+  var id2path = { top:'/', studio:'/studio', worlds:'/worlds', textures:'/textures', support:'/support' };
+  function norm(p){ p = (p || '/').replace(/\/+$/, ''); return p === '' ? '/' : p; }
+  function idForPath(p){ return path2id[norm(p)] || null; }
+  function go(id, smooth){
+    if(id === 'top'){ window.scrollTo({ top:0, behavior: smooth ? 'smooth' : 'auto' }); return; }
+    var el = document.getElementById(id);
+    if(el) el.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block:'start' });
+  }
+  // Recover a deep link routed through 404.html:  /?p=/support  ->  /support
+  var m = location.search.match(/[?&]p=([^&]*)/);
+  if(m){ history.replaceState(null, '', (decodeURIComponent(m[1]) || '/') + location.hash); }
+  // Intercept clicks on internal route links
+  document.addEventListener('click', function(e){
+    var a = e.target.closest ? e.target.closest('a[data-route]') : null;
+    if(!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    var href = a.getAttribute('href');
+    var id = idForPath(href);
+    if(id == null) return;
+    e.preventDefault();
+    if(norm(location.pathname) !== norm(href)) history.pushState(null, '', href);
+    go(id, true);
+  });
+  window.addEventListener('popstate', function(){
+    var id = idForPath(location.pathname);
+    if(id != null) go(id, false);
+  });
+  // Jump to the requested section on first load (deep link / refresh)
+  window.addEventListener('load', function(){
+    var id = idForPath(location.pathname);
+    if(id && id !== 'top') setTimeout(function(){ go(id, false); }, 80);
+  });
 })();
 </script>
 </body>
